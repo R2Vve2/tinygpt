@@ -1,0 +1,11 @@
+tokenizer: 1024 tokens learned in 27.6s
+dataset: 1,115,394 chars -> 459,792 tokens (2.43 chars/token)
+model: 1.97M parameters on cpu
+step     0 | train 6.9446 | val 6.9345 | ppl 1027.1 | 7s
+step   250 | train 3.5733 | val 3.8641 | ppl 47.7 | 280s
+step   500 | train 3.1056 | val 3.5554 | ppl 35.0 | 567s
+step   750 | train 2.8900 | val 3.4999 | ppl 33.1 | 797s
+step  1000 | train 2.7284 | val 3.4024 | ppl 30.0 | 991s
+step  1250 | train 2.5999 | val 3.3897 | ppl 29.7 | 1217s
+step  1500 | train 2.5193 | val 3.3965 | ppl 29.9 | 1409s
+best val loss 3.3897 (ppl 29.7) -> runs/shakespeare
